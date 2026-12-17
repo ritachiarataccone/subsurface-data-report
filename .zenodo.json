@@ -5,16 +5,35 @@
   "license": "MIT",
   "creators": [
     {
-      "name": "TODO_Surname, TODO_Name",
-      "affiliation": "Istituto Nazionale di Geofisica e Vulcanologia (INGV)"
+      "name": "Taccone, Rita Chiara",
+      "affiliation": "Istituto Nazionale di Geofisica e Vulcanologia (INGV)",
+      "orcid": "0000-0002-1048-6118"
+    },
+    {
+      "name": "Vico, Giuseppe",
+      "affiliation": "Istituto Nazionale di Geofisica e Vulcanologia (INGV)",
+      "orcid": "0000-0002-2040-0154"
+    },
+    {
+      "name": "Maesano, Francesco Emanuele",
+      "affiliation": "Istituto Nazionale di Geofisica e Vulcanologia (INGV)",
+      "orcid": "0000-0002-5652-1548"
+    },
+    {
+      "name": "Tiberti, Mara Monica",
+      "affiliation": "Istituto Nazionale di Geofisica e Vulcanologia (INGV)",
+      "orcid": "0000-0003-2504-853X"
+    },
+    {
+      "name": "Basili, Roberto",
+      "affiliation": "Istituto Nazionale di Geofisica e Vulcanologia (INGV)",
+      "orcid": "0000-0002-1213-0828"
     }
   ],
   "keywords": [
     "subsurface data",
     "geology",
-    "WFS",
     "Jupyter Notebook",
-    "INGV",
     "DISS"
   ]
 }

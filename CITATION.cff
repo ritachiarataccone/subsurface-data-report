@@ -21,9 +21,24 @@ keywords:
   - Jupyter Notebook
   - INGV
   - DISS
-# TODO: Update authors with full names, affiliations, and ORCIDs
 authors:
-  - family-names: "TODO_Surname"
-    given-names: "TODO_Name"
+  - family-names: "Vico"
+    given-names: "Giuseppe"
     affiliation: "Istituto Nazionale di Geofisica e Vulcanologia (INGV)"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"
+    orcid: "https://orcid.org/0000-0002-2040-0154"
+  - family-names: "Taccone"
+    given-names: "Rita Chiara"
+    affiliation: "Istituto Nazionale di Geofisica e Vulcanologia (INGV)"
+    orcid: "https://orcid.org/0000-0002-1048-6118"
+  - family-names: "Maesano"
+    given-names: "Francesco Emanuele"
+    affiliation: "Istituto Nazionale di Geofisica e Vulcanologia (INGV)"
+    orcid: "https://orcid.org/0000-0002-5652-1548"
+  - family-names: "Tiberti"
+    given-names: "Mara Monica"
+    affiliation: "Istituto Nazionale di Geofisica e Vulcanologia (INGV)"
+    orcid: "https://orcid.org/0000-0003-2504-853X"
+  - family-names: "Basili"
+    given-names: "Roberto"
+    affiliation: "Istituto Nazionale di Geofisica e Vulcanologia (INGV)"
+    orcid: "https://orcid.org/0000-0002-1213-0828"
