@@ -1,8 +1,7 @@
 # Subsurface Data Report
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-<!-- TODO: Replace <OWNER>/<REPO> after creating the GitHub repository -->
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<OWNER>/<REPO>/blob/main/subsurface_data_report.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ritachiarataccone/subsurface-data-report/blob/main/subsurface_data_report.ipynb)
 <!-- TODO: Uncomment and update with your Zenodo Concept DOI after the first release
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
 -->
