@@ -8,6 +8,8 @@
 
 Interactive Jupyter/Colab notebook tool for compiling subsurface data reports with WFS map integration, structured tables, JSON state persistence, and automated DOCX export.
 
+This tool is provided as supplementary material to the article *"Underground truthing of seismogenic faults: best practices on using and reporting subsurface geophysical data"* by Giuseppe Vico, Rita Chiara Taccone, Francesco Emanuele Maesano, Mara Monica Tiberti, and Roberto Basili (Istituto Nazionale di Geofisica e Vulcanologia, Via di Vigna Murata, 605, 00143, Roma, Italy), submitted to *Annals of Geophysics*.
+
 ![Subsurface Data Report notebook interface](notebook_interface.jpg)
 
 ## Main Features
@@ -51,5 +53,7 @@ If you use this software in your work, please cite it using the metadata in [`CI
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgements
+
+This work was supported by funding from the Joint Research Unit EPOS-Italia.
 
 Part of this project was developed with the assistance of Antigravity IDE.

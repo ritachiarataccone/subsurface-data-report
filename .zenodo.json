@@ -1,6 +1,6 @@
 {
   "title": "Subsurface Data Report",
-  "description": "Subsurface Data Report is an open-source interactive Jupyter Notebook tool (compatible with Google Colab and local Jupyter environments) designed to streamline the compilation of subsurface geological and geophysical reports. Built with ipywidgets, ipyleaflet, and python-docx, it provides a unified interface for managing structured log tables, uploading figures and logos, visualizing spatial data from WFS services on an interactive map, saving/reloading project states in JSON format, and exporting formatted DOCX reports.",
+  "description": "Subsurface Data Report is an open-source interactive Jupyter Notebook tool (compatible with Google Colab and local Jupyter environments) designed to streamline the compilation of subsurface geological and geophysical reports. Built with ipywidgets, ipyleaflet, and python-docx, it provides a unified interface for managing structured log tables, uploading figures and logos, visualizing spatial data from WFS services on an interactive map, saving/reloading project states in JSON format, and exporting formatted DOCX reports. This tool is provided as supplementary material to the article \"Underground truthing of seismogenic faults: best practices on using and reporting subsurface geophysical data\" by Giuseppe Vico, Rita Chiara Taccone, Francesco Emanuele Maesano, Mara Monica Tiberti, and Roberto Basili (Istituto Nazionale di Geofisica e Vulcanologia, Via di Vigna Murata, 605, 00143, Roma, Italy), submitted to Annals of Geophysics.",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
@@ -35,5 +35,6 @@
     "geology",
     "Jupyter Notebook",
     "DISS"
-  ]
+  ],
+  "notes": "This work was supported by funding from the Joint Research Unit EPOS-Italia. Part of this project was developed with the assistance of Antigravity IDE."
 }
