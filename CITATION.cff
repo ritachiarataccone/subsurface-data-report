@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "Subsurface Data Report"
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+version: "1.0.0"
+date-released: "2026-12-17"
+license: MIT
+# TODO: Replace <OWNER>/<REPO> with your GitHub repository path before publishing
+repository-code: "https://github.com/<OWNER>/<REPO>"
+# TODO: Add the Zenodo Concept DOI after the first Zenodo release
+# doi: "10.5281/zenodo.XXXXXXX"
+abstract: >-
+  Subsurface Data Report is an open-source interactive Jupyter Notebook tool
+  (compatible with Google Colab and local Jupyter environments) designed to
+  streamline the compilation of subsurface geological and geophysical reports,
+  with WFS map integration, structured log tables, JSON state persistence,
+  and automated DOCX export.
+keywords:
+  - subsurface data
+  - geology
+  - WFS
+  - Jupyter Notebook
+  - INGV
+  - DISS
+# TODO: Update authors with full names, affiliations, and ORCIDs
+authors:
+  - family-names: "TODO_Surname"
+    given-names: "TODO_Name"
+    affiliation: "Istituto Nazionale di Geofisica e Vulcanologia (INGV)"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"

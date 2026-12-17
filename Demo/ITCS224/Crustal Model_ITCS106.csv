@@ -1,0 +1,15 @@
+Age ;Main Units/Fms;Seismic facies;Velocity Model (m/s);Error;Gradient
+PS;Pleistocene Deposits;Medium- to high-amplitude;1849;;K= 0.5Hz
+PL;Pliocene deposits;Medium- to high-amplitude;1849;;
+Miocene;Marne a Pteropodi;Slightly transparent seismic facies in the lower part. Medium- to high-amplitude strong seismic reflectors in the upper part;3545;±500;-
+Miocene;Marne Cerrogna;Slightly transparent seismic facies in the lower part. Medium- to high-amplitude strong seismic reflectors in the upper part;3546;±501;
+Miocene;Bisciaro;Slightly transparent seismic facies in the lower part. Medium- to high-amplitude strong seismic reflectors in the upper part;3547;±502;
+Eocene;Scaglia Cinerea;Slightly transparent seismic facies in the lower part. Medium- to high-amplitude strong seismic reflectors in the upper part;3548;±503;
+Cretaceous-Eocene;Scaglia succession (Bianca, Rossa, Variegata);Repetition of transparent and medium-to high amplitude reflectors;4700;±600;
+Cretaceous;Fucoids;Continuous, medium- to high-amplitude and medium frequency reflectors;5400;±400;
+Cretaceous;Maiolica;Continuous, medium- to high-amplitude and medium frequency reflectors;5401;±401;
+Jurassic ;Diaspri;Continuous, medium- to high-amplitude and medium frequency reflectors;5402;±402;
+Jurassic ;Marne Mte Serrone;Continuous, medium- to high-amplitude and medium frequency reflectors;5403;±403;
+Jurassic ;Corniola;Continuous, medium- to high-amplitude and medium frequency reflectors;5404;±404;
+Jurassic  ;Calcare Massiccio;Transparent seismic facies embedded between the high amplitude reflectors;5900;±500;
+Triassic;Dolostones/Evaporites;High-amplitude seismic reflectors;6000;±400;

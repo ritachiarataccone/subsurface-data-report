@@ -1,0 +1,19 @@
+﻿ID;;;;
+B1;Quaternary;Continental deposits;;2200
+B2;Plio-Pleistocene;Plio-Pleistocene deposits;;3400
+B3;Miocene;Laga ;Medium- to high-amplitude seismic reflectors and heterogeneous seismic pattern, often characterized by strong and discontinuous seismic reflectors. ;4000
+B4;Miocene;Marne a Pteropodi;Slightly transparent seismic facies with strong reflectors in its upper part (UMH reflector). ;4800
+B5;Miocene;Marne Cerrogna;Slightly transparent seismic facies with strong reflectors in its upper part (UMH reflector). ;4800
+B6;Miocene;Bisciaro;Slightly transparent seismic facies with strong reflectors in its upper part (UMH reflector). ;4800
+B7;Eocene;Scaglia Cinerea;Slightly transparent seismic facies with strong reflectors in its upper part (UMH reflector). ;4800
+B8;Eocene;Scaglia Variegata;Repetition of transparent  and medium-to-high  amplitude reflectors. The  top is marked by VAS  seismic reflector,  characterized by generally  continuous signals with  medium-to high-amplitude. ;5800
+B9;Eocene;Scagli Rossa;Repetition of transparent  and medium-to-high  amplitude reflectors. The  top is marked by VAS  seismic reflector,  characterized by generally  continuous signals with  medium-to high-amplitude. ;5800
+B10;Cretaceous - Eocene;Scaglia Bianca;Repetition of transparent  and medium-to-high  amplitude reflectors. The  top is marked by VAS  seismic reflector,  characterized by generally  continuous signals with  medium-to high-amplitude. ;5800
+B11; Cretaceous;Fucoids;Continuous, medium- to high-amplitude and medium frequency reflectors. The top is marked by FUC seismic reflector, characterized by strong and continuous signals with high reflection coefficient. ;5900
+B12; Cretaceous;Maiolica;Continuous, medium- to high-amplitude and medium frequency reflectors. The top is marked by FUC seismic reflector, characterized by strong and continuous signals with high reflection coefficient. ;5900
+B13;Jurassic;Diaspri;Continuous, medium- to high-amplitude and medium frequency reflectors. The top is marked by FUC seismic reflector, characterized by strong and continuous signals with high reflection coefficient. ;5900
+B14;Jurassic;Marne Mte Serrone;Continuous, medium- to high-amplitude and medium frequency reflectors. The top is marked by FUC seismic reflector, characterized by strong and continuous signals with high reflection coefficient. ;5900
+B15;Jurassic;Corniola;Continuous, medium- to high-amplitude and medium frequency reflectors. The top is marked by FUC seismic reflector, characterized by strong and continuous signals with high reflection coefficient. ;5900
+B16;Jurassic  ;Calcare Massiccio;Transparent seismic facies embedded between the high amplitude ITR reflectors and the layered J-C unit. ;6400
+B17;Triassic;Dolostones/Evaporites;High-amplitude seismic reflectors, generally layered and continuous. ITR reflector within the unit is generally well recognizable in the entire seismic dataset. ;6500
+B18;pre-Upper Triassic;;High-amplitude continuous seismic reflectors showing consistent layering similar to TR (thickness up to 0.7–1 s TWT).;6500 

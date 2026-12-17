@@ -1,0 +1,20 @@
+{
+  "title": "Subsurface Data Report",
+  "description": "Subsurface Data Report is an open-source interactive Jupyter Notebook tool (compatible with Google Colab and local Jupyter environments) designed to streamline the compilation of subsurface geological and geophysical reports. Built with ipywidgets, ipyleaflet, and python-docx, it provides a unified interface for managing structured log tables, uploading figures and logos, visualizing spatial data from WFS services on an interactive map, saving/reloading project states in JSON format, and exporting formatted DOCX reports.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "TODO_Surname, TODO_Name",
+      "affiliation": "Istituto Nazionale di Geofisica e Vulcanologia (INGV)"
+    }
+  ],
+  "keywords": [
+    "subsurface data",
+    "geology",
+    "WFS",
+    "Jupyter Notebook",
+    "INGV",
+    "DISS"
+  ]
+}
