@@ -22,14 +22,14 @@ keywords:
   - INGV
   - DISS
 authors:
-  - family-names: "Vico"
-    given-names: "Giuseppe"
-    affiliation: "Istituto Nazionale di Geofisica e Vulcanologia (INGV)"
-    orcid: "https://orcid.org/0000-0002-2040-0154"
   - family-names: "Taccone"
     given-names: "Rita Chiara"
     affiliation: "Istituto Nazionale di Geofisica e Vulcanologia (INGV)"
     orcid: "https://orcid.org/0000-0002-1048-6118"
+  - family-names: "Vico"
+    given-names: "Giuseppe"
+    affiliation: "Istituto Nazionale di Geofisica e Vulcanologia (INGV)"
+    orcid: "https://orcid.org/0000-0002-2040-0154"
   - family-names: "Maesano"
     given-names: "Francesco Emanuele"
     affiliation: "Istituto Nazionale di Geofisica e Vulcanologia (INGV)"
